@@ -1,0 +1,14 @@
+{
+  "name": "taxdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TaxDesk - Indian Payroll & TDS Management SaaS",
+  "scripts": {
+    "dev": "concurrently -n \"API,WEB\" -c \"indigo,emerald\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
